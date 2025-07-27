@@ -20,3 +20,6 @@ __pycache__/
 # Ignore model files
 llm_model/
 semantic_model/
+
+# ignore the output file
+challenge1b_output.json
