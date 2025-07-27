@@ -1,0 +1,75 @@
+{
+    "metadata": {
+        "input_documents": [
+            "South of France - Cities.pdf",
+            "South of France - Cuisine.pdf",
+            "South of France - History.pdf",
+            "South of France - Restaurants and Hotels.pdf",
+            "South of France - Things to Do.pdf",
+            "South of France - Tips and Tricks.pdf",
+            "South of France - Traditions and Culture.pdf"
+        ],
+        "persona": "Travel Planner",
+        "job_to_be_done": "Plan a trip of 4 days for a group of 10 college friends.",
+        "processing_timestamp": "2025-07-27T17:49:25.857578"
+    },
+    "extracted_sections": [
+        {
+            "document": "South of France - Tips and Tricks.pdf",
+            "section_title": "Additional Tips: Wear moisture-wicking clothing and sturdy hiking boots. Bring a map",
+            "importance_rank": 1,
+            "page_number": 6
+        },
+        {
+            "document": "South of France - Cities.pdf",
+            "section_title": "Transportation : The region is well-connected by an extensive network of trains,",
+            "importance_rank": 2,
+            "page_number": 1
+        },
+        {
+            "document": "South of France - Tips and Tricks.pdf",
+            "section_title": "Portable Laundry Kit: A small laundry kit with detergent and a travel clothesline can",
+            "importance_rank": 3,
+            "page_number": 1
+        },
+        {
+            "document": "South of France - Tips and Tricks.pdf",
+            "section_title": "Additional Tips: Plan your wine tour route in advance and consider hiring a driver or",
+            "importance_rank": 4,
+            "page_number": 7
+        },
+        {
+            "document": "South of France - Tips and Tricks.pdf",
+            "section_title": "Additional Tips: Bring a favorite stuffed animal or comfort item to help kids feel at",
+            "importance_rank": 5,
+            "page_number": 6
+        }
+    ],
+    "subsection_analysis": [
+        {
+            "document": "South of France - Tips and Tricks.pdf",
+            "refined_text": "and compass or GPS device. Pack energy bars or snacks for long hikes.",
+            "page_number": 6
+        },
+        {
+            "document": "South of France - Cities.pdf",
+            "refined_text": "buses, and flights. Renting a car is also a great option for exploring the countryside and smaller towns.",
+            "page_number": 1
+        },
+        {
+            "document": "South of France - Tips and Tricks.pdf",
+            "refined_text": "be handy for longer trips.",
+            "page_number": 1
+        },
+        {
+            "document": "South of France - Tips and Tricks.pdf",
+            "refined_text": "joining a guided tour to avoid drinking and driving.",
+            "page_number": 7
+        },
+        {
+            "document": "South of France - Tips and Tricks.pdf",
+            "refined_text": "home. Consider packing a travel potty for young children.",
+            "page_number": 6
+        }
+    ]
+}
